@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "tag": "v1.1.0",
-  "notes": "1. 客流页清爽改版：合并为统一考核总览卡 + 折叠公式说明；大幅优化客流与近 4 周历史周报并发及模板复用刷新速度\n2. 历史周报新增 Swift Charts 近 4 周服务率趋势图与一键分享脱敏周报长图\n3. 新增排班一键导出 iOS 系统日历、早/中/晚班独立提前响铃、每日收工复盘提醒与 Siri 快捷指令\n4. 课程卡片新增实时倒计时与超时警示，首页新增闹钟权限提醒与「回到今天」，设置页新增自动更新红点与 GitHub 发布页直达",
-  "download_url": "https://github.com/Amgdey/MyCoach-Alarm/releases/latest"
+  "version": "1.1.1",
+  "tag": "v1.1.1",
+  "download_url": "https://github.com/Amgdey/MyCoach-Alarm/releases/tag/v1.1.1",
+  "notes": "1. 修复课程卡片与各页面窄屏文字折行跑偏问题，二次闹钟排版更清晰；\n2. 排班页支持自动抓取并提前查看下周排班，支持一键设下周闹钟与导出日历；\n3. 首页公告横幅升级为单次展示并支持手动关闭。"
 }
